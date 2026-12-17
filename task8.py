@@ -94,6 +94,8 @@ def delete_product():
     with open("product.json", "w", encoding="utf-8") as file:
         json.dump(data, file, indent=4)
 
+        
+    print(f"Product with ID {product_id} deleted successfully!")
 
 @admin_required
 def admin_dashboard():
@@ -115,7 +117,7 @@ def admin_dashboard():
         elif admin_choice == '3':
             print("Logging out from Admin Panel...")
             break
-        
+
         else:
             print("Invalid choice, try again.")
 
